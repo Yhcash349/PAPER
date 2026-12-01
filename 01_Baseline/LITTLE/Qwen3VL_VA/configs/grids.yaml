@@ -1,0 +1,11 @@
+# 预处理器返回的 video_grid_thw 另行记录。两档正式网格需 M1 显存实测后填写。
+smoke:
+  frames: 16
+  height: 256
+  width: 256
+  pruning_rate: 0.75
+  concurrency: 1
+  tensor_parallel_size: 1
+  dtype: bfloat16
+grid_s: null
+grid_m: null

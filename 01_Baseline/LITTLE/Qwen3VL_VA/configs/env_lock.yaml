@@ -1,0 +1,33 @@
+vllm:
+  repository: https://github.com/vllm-project/vllm
+  commit: 2986b5cb092cb0f1a1fafcb1f031b2a59b1d7448
+model:
+  id: Qwen/Qwen3-VL-2B-Instruct
+  revision: 89644892e4d85e24eaac8bacfd4f463576704203
+  tokenizer_revision: 89644892e4d85e24eaac8bacfd4f463576704203
+  processor_revision: 89644892e4d85e24eaac8bacfd4f463576704203
+local_cpu:
+  platform: linux-x86_64
+  python: "3.12"
+  package_lock: configs/requirements-cpu.lock
+  torch: "2.14.0+cpu"
+  torchvision: "0.29.2+cpu"
+  transformers: "5.23.0"
+gpu_runtime:
+  platform: linux-x86_64
+  python: "3.12"
+  target: ["NVIDIA L4", "NVIDIA GeForce RTX 4090"]
+  package_lock: configs/requirements-gpu.txt
+  vllm_wheel_version: "0.34.0rc1.dev939+g2986b5cb0"
+  vllm_wheel_sha256: c097e31000d9658f0b1f97c0bcba02dc37fb186162521174f639584441704651
+  torch: "2.14.0+cu132"
+  torchvision: "0.29.2+cu132"
+  torchaudio: "2.11.1+cu132"
+  transformers: "5.23.0"
+  triton: "3.8.0"
+  torch_cuda: "13.2"
+  measured_driver: null
+  measured_attention_backend: null
+colab_cli:
+  package: google-colab-cli
+  version: "0.8.0"
